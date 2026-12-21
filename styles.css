@@ -397,6 +397,24 @@ h1 { margin-bottom: 1.8rem; font-size: 3.8rem; line-height: 1.4; letter-spacing:
 .voice-area h3 { margin-top: 2rem; font-family: var(--serif); font-size: 1.25rem; }
 .voice-article h4 { margin: 0 0 .5rem; font-size: 1rem; color: var(--green); }
 .voice-article .record-card[id] { scroll-margin-top: 5rem; }
+.voice-photo {
+  margin: 0 0 1.5rem;
+  max-width: 100%;
+  min-width: 0;
+}
+.voice-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: white;
+}
+.voice-photo figcaption {
+  margin-top: .65rem;
+  font-size: .8125rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
 .voice-footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .voice-signature { font-family: var(--serif); font-weight: 600; }
 
